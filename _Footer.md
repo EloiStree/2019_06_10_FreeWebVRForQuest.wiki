@@ -1,0 +1,1 @@
+[![](https://github.com/EloiStree/CodeAndQuestsEveryday/raw/master/Modo/ModoCodeAndQuestsFooterEveryDay.png?raw=true)](https://codeandquests.page.link/about)
